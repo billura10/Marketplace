@@ -277,6 +277,10 @@ body {
   gap: 30px;
 }
 
+.img__list {
+  max-width: 330px;
+}
+
 .collection__btn {
   padding: 33px 16px;
   font-weight: 700;
@@ -289,23 +293,22 @@ body {
   border: 2px solid #A259FF;
 }
 
-@media (max-width: 1212px) {
-  .header__nav, .header__btn {
-    display: none;
-  }
-  .header__menu-btn {
-    display: block;
-  }
-  .site-header {
-    padding: 15px 50px;
-  }
-  .header__left-wrapper > img {
-    width: 183px;
-    height: 24px;
-  }
+.collection__bottom {
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 140%;
+  color: white;
+  margin-bottom: 10px;
 }
-@media (max-width: 605px) {
-  .site-header {
-    padding: 15px 0 30px;
-  }
+
+.collection-bottom {
+  display: block;
+}
+
+.collection__name {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 140%;
+  color: white;
+  margin-bottom: 10px;
 }/*# sourceMappingURL=main.css.map */
