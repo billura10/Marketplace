@@ -1,0 +1,49 @@
+.site-header{
+    padding: 20px 50px;
+    margin: 0 auto;
+}
+.header{
+    @include Display($items:center, $space:space-between, $gap:0px);
+}
+.header__left-part{
+    margin-right: 330px;
+}
+.header__nav{
+    @include Display($items:center, $space:start, $gap:40px)
+}
+.header__nav-link{
+    @include TextStyle($FW:600, $FS:16px, $LH:140%, $CLR:$color-white, $MB:0px);
+    transition: all 0.3s;
+    &:hover{
+        color: $color-purple;
+        transform: scale(1.2);
+    }
+}
+.header__btn{
+    @include ButtonStyle($BC:$color-white, $BG:$color-purple, $HB:transparent);
+}
+.header__menu-btn{
+    background-color: transparent;
+    border: none;
+    display: none;
+}
+@media (max-width:1212px){
+    .header__nav,.header__btn{
+        display: none;
+    }
+    .header__menu-btn{
+        display: block;
+    }
+    .site-header{
+        padding: 15px 50px;
+    }
+    .header__left-wrapper > img{
+        width: 183px;
+        height: 24px;
+    }
+}
+@media (max-width:605px){
+    .site-header{
+        padding: 15px 0 30px;
+    }
+}
